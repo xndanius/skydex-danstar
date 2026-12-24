@@ -1,0 +1,60 @@
+[
+ {
+  "object": "DTN0023",
+  "src": "findings/assets/decam-dtn0023/stack_20201017.webp",
+  "night": "2020-10-17",
+  "kind": "object",
+  "exposures": 96,
+  "S": 11.2,
+  "label": "night of 2020-10-17 · VR · 96 exposures added along the motion · S/N 11 in the circle"
+ },
+ {
+  "object": "DTN0023",
+  "src": "findings/assets/decam-dtn0023/empty_20201017_20211006.webp",
+  "night": "2021-10-06",
+  "place_of": "2020-10-17",
+  "kind": "control",
+  "exposures": 97,
+  "S": -0.9,
+  "would_be": 9.4,
+  "label": "same place on 2021-10-06 · VR · 97 exposures, treated the same way · S/N -0.9 in the middle, the object would have 9"
+ },
+ {
+  "object": "DTN0023",
+  "src": "findings/assets/decam-dtn0023/stack_20210908.webp",
+  "night": "2021-09-08",
+  "kind": "object",
+  "exposures": 70,
+  "S": 7.5,
+  "label": "night of 2021-09-08 · VR · 70 exposures added along the motion · S/N 8 in the circle"
+ },
+ {
+  "object": "DTN0023",
+  "src": "findings/assets/decam-dtn0023/empty_20210908_20211005.webp",
+  "night": "2021-10-05",
+  "place_of": "2021-09-08",
+  "kind": "control",
+  "exposures": 96,
+  "S": -1.1,
+  "would_be": 13.3,
+  "label": "same place on 2021-10-05 · VR · 96 exposures, treated the same way · S/N -1.1 in the middle, the object would have 13"
+ },
+ {
+  "object": "DTN0023",
+  "src": "findings/assets/decam-dtn0023/stack_20211005.webp",
+  "night": "2021-10-05",
+  "kind": "object",
+  "exposures": 97,
+  "S": 10.2,
+  "label": "night of 2021-10-05 · VR · 97 exposures added along the motion · S/N 10 in the circle"
+ },
+ {
+  "object": "DTN0023",
+  "src": "findings/assets/decam-dtn0023/stack_20220823.webp",
+  "night": "2022-08-23",
+  "kind": "object",
+  "exposures": 115,
+  "S": 12.6,
+  "label": "night of 2022-08-23 · VR · 115 exposures added along the motion · S/N 13 in the circle"
+ }
+]

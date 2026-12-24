@@ -1,0 +1,71 @@
+[
+ {
+  "object": "DTN0025",
+  "src": "findings/assets/decam-dtn0025/stack_20190829.webp",
+  "night": "2019-08-29",
+  "kind": "object",
+  "exposures": 98,
+  "S": 12.8,
+  "label": "night of 2019-08-29 · VR · 98 exposures added along the motion · S/N 13 in the circle"
+ },
+ {
+  "object": "DTN0025",
+  "src": "findings/assets/decam-dtn0025/stack_20190927.webp",
+  "night": "2019-09-27",
+  "kind": "object",
+  "exposures": 97,
+  "S": 7.0,
+  "label": "night of 2019-09-27 · VR · 97 exposures added along the motion · S/N 7 in the circle"
+ },
+ {
+  "object": "DTN0025",
+  "src": "findings/assets/decam-dtn0025/empty_20190927_20220821.webp",
+  "night": "2022-08-21",
+  "place_of": "2019-09-27",
+  "kind": "control",
+  "exposures": 65,
+  "S": -0.7,
+  "would_be": 7.4,
+  "label": "same place on 2022-08-21 · VR · 65 exposures, treated the same way · S/N -0.7 in the middle, the object would have 7"
+ },
+ {
+  "object": "DTN0025",
+  "src": "findings/assets/decam-dtn0025/stack_20201017.webp",
+  "night": "2020-10-17",
+  "kind": "object",
+  "exposures": 96,
+  "S": 7.5,
+  "label": "night of 2020-10-17 · VR · 96 exposures added along the motion · S/N 8 in the circle"
+ },
+ {
+  "object": "DTN0025",
+  "src": "findings/assets/decam-dtn0025/empty_20201017_20190829.webp",
+  "night": "2019-08-29",
+  "place_of": "2020-10-17",
+  "kind": "control",
+  "exposures": 99,
+  "S": 0.2,
+  "would_be": 9.2,
+  "label": "same place on 2019-08-29 · VR · 99 exposures, treated the same way · S/N 0.2 in the middle, the object would have 9"
+ },
+ {
+  "object": "DTN0025",
+  "src": "findings/assets/decam-dtn0025/stack_20211006.webp",
+  "night": "2021-10-06",
+  "kind": "object",
+  "exposures": 97,
+  "S": 8.4,
+  "label": "night of 2021-10-06 · VR · 97 exposures added along the motion · S/N 8 in the circle"
+ },
+ {
+  "object": "DTN0025",
+  "src": "findings/assets/decam-dtn0025/empty_20211006_20201017.webp",
+  "night": "2020-10-17",
+  "place_of": "2021-10-06",
+  "kind": "control",
+  "exposures": 96,
+  "S": -0.5,
+  "would_be": 9.7,
+  "label": "same place on 2020-10-17 · VR · 96 exposures, treated the same way · S/N -0.5 in the middle, the object would have 10"
+ }
+]
