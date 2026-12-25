@@ -1,0 +1,52 @@
+{
+ "k47": {
+  "linkB": 15.95,
+  "near": [
+   "2019-09-27",
+   "2021 RM237",
+   249
+  ],
+  "above": {
+   "2019-08-29": 0,
+   "2019-09-27": 0,
+   "2020-10-17": 0,
+   "2021-10-05": 0,
+   "2022-08-23": 0,
+   "2025-10-11": 0,
+   "2025-10-13": 0
+  },
+  "more": []
+ },
+ "p25_86": {
+  "linkB": 10.2,
+  "near": [
+   "2022-08-23",
+   "2019 QT110",
+   210
+  ],
+  "above": {
+   "2019-09-28": 0,
+   "2020-10-17": 0,
+   "2021-10-03": 0,
+   "2022-08-23": 0,
+   "2025-10-11": 0,
+   "2025-10-13": 0
+  },
+  "more": [
+   {
+    "date": "2021-09-05",
+    "S": 3.1,
+    "above": 0,
+    "predicted": true,
+    "why": "place known to 0.1 arcsec from the orbit; 51 exposures (2.1 h) give S 3.1, below 5: too short a night for an object this faint"
+   },
+   {
+    "date": "2025-10-25",
+    "S": 4.0,
+    "above": 3,
+    "predicted": true,
+    "why": "place known to 0.4 arcsec; 151 exposures give S 4.0 and 3 of 200 empty places are as bright, so the night shows nothing certain"
+   }
+  ]
+ }
+}

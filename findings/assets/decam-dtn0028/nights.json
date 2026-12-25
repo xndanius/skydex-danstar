@@ -1,0 +1,122 @@
+{
+ "2019-09-28": {
+  "exposures_used": 96,
+  "exposures": 96,
+  "hours": 3.93,
+  "filters": {
+   "VR": 96
+  },
+  "S": 9.6,
+  "kept": 0.85,
+  "m5": 26.61,
+  "VR": 26.23,
+  "V": 26.48,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2021 RT237",
+   "arcsec": 961
+  },
+  "control": {
+   "night": "2020-10-17",
+   "exposures_used": 96,
+   "S": -2.2,
+   "m5": 26.71
+  }
+ },
+ "2020-10-17": {
+  "exposures_used": 96,
+  "exposures": 96,
+  "hours": 3.94,
+  "filters": {
+   "VR": 96
+  },
+  "S": 8.9,
+  "kept": 0.81,
+  "m5": 26.61,
+  "VR": 26.25,
+  "V": 26.5,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2021 RT237",
+   "arcsec": 993
+  },
+  "control": {
+   "night": "2021-10-06",
+   "exposures_used": 97,
+   "S": 0.5,
+   "m5": 26.52
+  }
+ },
+ "2021-10-03": {
+  "exposures_used": 100,
+  "exposures": 100,
+  "hours": 4.15,
+  "filters": {
+   "VR": 100
+  },
+  "S": 12.0,
+  "kept": 0.85,
+  "m5": 26.67,
+  "VR": 26.02,
+  "V": 26.27,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2019 QH110",
+   "arcsec": 727
+  }
+ },
+ "2022-08-23": {
+  "exposures_used": 115,
+  "exposures": 115,
+  "hours": 4.71,
+  "filters": {
+   "VR": 115
+  },
+  "S": 12.8,
+  "kept": 0.85,
+  "m5": 26.72,
+  "VR": 26.05,
+  "V": 26.3,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2019 QT110",
+   "arcsec": 210
+  }
+ },
+ "2025-10-11": {
+  "exposures_used": 167,
+  "exposures": 167,
+  "hours": 6.97,
+  "filters": {
+   "VR": 167
+  },
+  "S": 8.3,
+  "kept": 0.89,
+  "m5": 26.5,
+  "VR": 26.12,
+  "V": 26.37,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2021 RX237",
+   "arcsec": 506
+  }
+ },
+ "2025-10-13": {
+  "exposures_used": 159,
+  "exposures": 159,
+  "hours": 6.54,
+  "filters": {
+   "VR": 159
+  },
+  "S": 8.7,
+  "kept": 0.89,
+  "m5": 26.65,
+  "VR": 26.21,
+  "V": 26.46,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2021 RX237",
+   "arcsec": 503
+  }
+ }
+}

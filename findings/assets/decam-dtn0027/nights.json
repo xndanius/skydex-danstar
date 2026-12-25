@@ -1,0 +1,146 @@
+{
+ "2019-08-29": {
+  "exposures_used": 99,
+  "exposures": 99,
+  "hours": 4.15,
+  "filters": {
+   "VR": 99
+  },
+  "S": 29.1,
+  "kept": 0.86,
+  "m5": 26.87,
+  "VR": 25.4,
+  "V": 25.65,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2021 RM237",
+   "arcsec": 405
+  },
+  "control": {
+   "night": "2020-10-17",
+   "exposures_used": 96,
+   "S": 0.5,
+   "m5": 26.77
+  }
+ },
+ "2019-09-27": {
+  "exposures_used": 97,
+  "exposures": 97,
+  "hours": 3.97,
+  "filters": {
+   "VR": 97
+  },
+  "S": 16.2,
+  "kept": 0.85,
+  "m5": 26.27,
+  "VR": 25.3,
+  "V": 25.55,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2021 RM237",
+   "arcsec": 249
+  },
+  "control": {
+   "night": "2019-08-29",
+   "exposures_used": 99,
+   "S": -0.5,
+   "m5": 26.96
+  }
+ },
+ "2020-10-17": {
+  "exposures_used": 96,
+  "exposures": 96,
+  "hours": 3.94,
+  "filters": {
+   "VR": 96
+  },
+  "S": 19.9,
+  "kept": 0.84,
+  "m5": 26.72,
+  "VR": 25.49,
+  "V": 25.74,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2026 GD94",
+   "arcsec": 667
+  },
+  "control": {
+   "night": "2021-10-06",
+   "exposures_used": 97,
+   "S": 0.6,
+   "m5": 26.62
+  }
+ },
+ "2021-10-05": {
+  "exposures_used": 97,
+  "exposures": 97,
+  "hours": 3.96,
+  "filters": {
+   "VR": 97
+  },
+  "S": 20.3,
+  "kept": 0.86,
+  "m5": 26.58,
+  "VR": 25.35,
+  "V": 25.6,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2019 QO111",
+   "arcsec": 406
+  }
+ },
+ "2022-08-23": {
+  "exposures_used": 114,
+  "exposures": 115,
+  "hours": 4.71,
+  "filters": {
+   "VR": 114
+  },
+  "S": 24.1,
+  "kept": 0.87,
+  "m5": 26.74,
+  "VR": 25.38,
+  "V": 25.63,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2019 QZ134",
+   "arcsec": 573
+  }
+ },
+ "2025-10-11": {
+  "exposures_used": 167,
+  "exposures": 167,
+  "hours": 6.97,
+  "filters": {
+   "VR": 167
+  },
+  "S": 14.7,
+  "kept": 0.9,
+  "m5": 26.54,
+  "VR": 25.53,
+  "V": 25.78,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2019 QV110",
+   "arcsec": 452
+  }
+ },
+ "2025-10-13": {
+  "exposures_used": 159,
+  "exposures": 159,
+  "hours": 6.54,
+  "filters": {
+   "VR": 159
+  },
+  "S": 18.7,
+  "kept": 0.9,
+  "m5": 26.69,
+  "VR": 25.42,
+  "V": 25.67,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2019 QV110",
+   "arcsec": 437
+  }
+ }
+}
