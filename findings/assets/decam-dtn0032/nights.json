@@ -1,0 +1,132 @@
+{
+ "2019-08-28": {
+  "exposures_used": 101,
+  "exposures": 101,
+  "hours": 4.16,
+  "filters": {
+   "VR": 101
+  },
+  "S": 16.4,
+  "kept": 0.83,
+  "m5": 26.41,
+  "VR": 25.31,
+  "V": 25.56,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2021 RC237",
+   "arcsec": 95
+  },
+  "control": {
+   "night": "2019-09-26",
+   "exposures_used": 94,
+   "S": -0.1,
+   "m5": 26.39
+  },
+  "S_cutouts": 16.6,
+  "S_from": "judge v3.2 image test, pred place (compact.txt)"
+ },
+ "2020-10-16": {
+  "exposures_used": 96,
+  "exposures": 96,
+  "hours": 3.93,
+  "filters": {
+   "VR": 96
+  },
+  "S": 18.5,
+  "kept": 0.83,
+  "m5": 26.59,
+  "VR": 25.44,
+  "V": 25.69,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2021 RC237",
+   "arcsec": 405
+  },
+  "control": {
+   "night": "2019-08-28",
+   "exposures_used": 101,
+   "S": 2.4,
+   "m5": 26.38
+  },
+  "S_cutouts": 18.8,
+  "S_from": "judge v3.2 image test, pred place (compact.txt)"
+ },
+ "2021-10-06": {
+  "exposures_used": 97,
+  "exposures": 97,
+  "hours": 3.96,
+  "filters": {
+   "VR": 97
+  },
+  "S": 17.0,
+  "kept": 0.83,
+  "m5": 26.58,
+  "VR": 25.56,
+  "V": 25.81,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2021 RF237",
+   "arcsec": 396
+  },
+  "control": {
+   "night": "2020-10-17",
+   "exposures_used": 95,
+   "S": -0.4,
+   "m5": 26.74
+  },
+  "S_cutouts": 17.0,
+  "S_from": "judge v3.2 image test, pred place (compact.txt)"
+ },
+ "2023-09-15": {
+  "exposures_used": 105,
+  "exposures": 105,
+  "hours": 4.44,
+  "filters": {
+   "g": 53,
+   "i": 26,
+   "r": 26
+  },
+  "S": 10.4,
+  "kept": 0.87,
+  "m5": 26.1,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2019 QA111",
+   "arcsec": 499
+  },
+  "control": {
+   "night": "2022-08-23",
+   "exposures_used": 114,
+   "S": 0.4,
+   "m5": 26.65
+  },
+  "S_cutouts": 9.6,
+  "S_from": "judge v3.2 image test, pred place (compact.txt)"
+ },
+ "2023-09-16": {
+  "exposures_used": 176,
+  "exposures": 176,
+  "hours": 7.51,
+  "filters": {
+   "g": 88,
+   "i": 44,
+   "r": 44
+  },
+  "S": 17.5,
+  "kept": 0.93,
+  "m5": 26.51,
+  "above": 0,
+  "nearest_q_beyond_5au": {
+   "name": "2019 QA111",
+   "arcsec": 501
+  },
+  "control": {
+   "night": "2022-08-23",
+   "exposures_used": 115,
+   "S": 0.8,
+   "m5": 26.65
+  },
+  "S_cutouts": 17.0,
+  "S_from": "judge v3.2 image test, pred place (compact.txt)"
+ }
+}
